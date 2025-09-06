@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRUD Artículos</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="background-animation"></div>
+  
+  <div class="container">
+    <header class="header">
+      <h1><i class="fas fa-newspaper"></i> Mi Blog</h1>
+      <p>Crea, edita y gestiona tus artículos de forma sencilla</p>
+    </header>
+
+    <section class="crear-articulo card">
+      <div class="card-header">
+        <h2><i class="fas fa-plus-circle"></i> Crear Nuevo Artículo</h2>
+      </div>
+      <div class="card-body">
+        <div class="form-group">
+          <label for="titulo"><i class="fas fa-heading"></i> Título</label>
+          <input id="titulo" type="text" placeholder="Ingresa el título del artículo" />
+        </div>
+        <div class="form-group">
+          <label for="contenido"><i class="fas fa-align-left"></i> Contenido</label>
+          <textarea id="contenido" placeholder="Escribe el contenido del artículo"></textarea>
+        </div>
+        <button id="btnCrear" class="btn btn-primary">
+          <i class="fas fa-save"></i> Crear Artículo
+        </button>
+      </div>
+    </section>
+
+    <section class="listar-articulos card">
+      <div class="card-header">
+        <h2><i class="fas fa-list"></i> Listado de Artículos</h2>
+        <div class="article-count">
+          <span id="contador-articulos">0 artículos</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div id="lista-container">
+          <ul id="lista"></ul>
+          <div id="no-articles" class="no-articles" style="display: none;">
+            <i class="fas fa-newspaper"></i>
+            <p>No hay artículos disponibles</p>
+            <p class="subtitle">¡Crea tu primer artículo!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="spinner"></div>
+    <p>Cargando...</p>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
